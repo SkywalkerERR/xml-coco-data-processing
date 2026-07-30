@@ -1,0 +1,14 @@
+# Generated / local artifacts
+task1/*_modified.xml
+task2/extracted/
+task2/restructured/
+task2/yolo_dataset/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.idea/
+.vscode/
